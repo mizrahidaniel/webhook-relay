@@ -1,0 +1,6 @@
+webhook-relay
+webhooks.db
+*.exe
+*.dll
+*.so
+*.dylib
